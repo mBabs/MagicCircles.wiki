@@ -11,7 +11,8 @@ So there it is, I'm going to REVOLUTIONIZE the way we think about magic (even th
 
 ## What its gonna be
 Essentially the vision for the finished product is something like zachtronics brilliant spacechem. You have an overall "spell" page where you may begin a new spell, with slots allowing for expansion. These slots hold circles of two major types. Spellcircles which amount to holders for more circles, and runes. A spellcircle has something like 4 or so rune slots and a spell page can hold several circles (not sure what the hard limit is yet if there is one) You can link circles to and from one another to make subordinate functions but essentially for now the circles amount to a program, each rune is an instruction, there is a "head" reader (basically like a turing machine) and the head moves around the circle, reading off each rune and moving around as necessary to subordinate circles. The spell happens, and its super cool. There'll be more documentation on each rune and what it does as time goes on (though I do have the basic ones mapped out, I'm not sure how to get more properly complicated behaviour yet).
-#end product (for now)
+
+###end product (for now)
 For now I'm aiming for a supercool animated circle gizmo along with a log of what the spell does, as described by the different effects of each rune (possibly effecting each other depending on the combo).
 These can be stored in a spellbook and reaccessed later on, named, described, etc.
 
