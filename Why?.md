@@ -1,0 +1,8 @@
+So at the time of this writing there's not really anything here to begin with. But I figure this page will be for jotting down my thoughts on what exactly it is I'm making here.
+
+##Mission Statement (sorta)
+Magic users in everything are tremendously boring. For the grand majority of cases you have the dude doing all the cool magic stuff (the wizard guy on the screen in the silly hat) and you, the guy sitting in his chair spamming the x key (or saying "magic missile" over and over). 
+
+Basically wizards are always framed as these smart, all-knowning sagelike types but so far as I can tell outside of a few exceptions (magicka and ni no kuni come to mind) not much attempts to model the actual casting of magic on the players side. This goes double for tabletop games, which I find very boring on casting side despite not doing anything all that different from the guy sitting across the table hacking slashing and shooting his way through the horde of enemies. 
+
+I think this disconnect is due to not really being able to properly picture what it is I'm even doing as a spellcaster. Sure pressing "x" is at least a bit more of an action on my part but what goes into casting anyway? I figure the easiest way to model casting in a way that has depth within the real world is to make it a programming language. Games like infinifactory (and basically everything by zachtronics) are super-fun anyway. In terms of actually getting proper depth within this system, well, I guess I'll argue that once I get to that point. But for now I think striving towards a better model of magic is probably, hopefully, going to make things more fun in the long run (and at worst is another project I drop).
